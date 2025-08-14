@@ -1,0 +1,8 @@
+C:\Users\Thiago\source\repos\Trabalho Prático\Main\bin\Debug\Main.exe.config
+C:\Users\Thiago\source\repos\Trabalho Prático\Main\bin\Debug\Main.exe
+C:\Users\Thiago\source\repos\Trabalho Prático\Main\bin\Debug\Main.pdb
+C:\Users\Thiago\source\repos\Trabalho Prático\Main\obj\Debug\Main.csproj.AssemblyReference.cache
+C:\Users\Thiago\source\repos\Trabalho Prático\Main\obj\Debug\Main.csproj.CoreCompileInputs.cache
+C:\Users\Thiago\source\repos\Trabalho Prático\Main\obj\Debug\Main.exe
+C:\Users\Thiago\source\repos\Trabalho Prático\Main\obj\Debug\Main.pdb
+C:\Users\Thiago\source\repos\Trabalho Prático\Main\obj\Debug\Main.exe.config

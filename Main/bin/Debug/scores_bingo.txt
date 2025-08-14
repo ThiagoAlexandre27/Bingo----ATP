@@ -1,0 +1,3 @@
+Jogador 1: 0 pontos
+Jogador 2: 100 pontos
+---------------------------
